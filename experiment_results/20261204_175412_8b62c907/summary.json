@@ -1,0 +1,98 @@
+{
+  "planned": 12,
+  "attempted": 6,
+  "results": {
+    "COMPLETED": 5,
+    "MANAGER_FAILED": 1
+  },
+  "by_route": {
+    "101->102": {
+      "attempted": 1,
+      "completed": 1,
+      "aborted_link": 0,
+      "eligible": 1,
+      "completion_pct": 100.0,
+      "completed_duration_by_source": {
+        "manager_total_s": {
+          "count": 1,
+          "median_s": 28.616,
+          "min_s": 28.616,
+          "max_s": 28.616
+        }
+      }
+    },
+    "102->201": {
+      "attempted": 1,
+      "completed": 1,
+      "aborted_link": 0,
+      "eligible": 1,
+      "completion_pct": 100.0,
+      "completed_duration_by_source": {
+        "manager_total_s": {
+          "count": 1,
+          "median_s": 119.155,
+          "min_s": 119.155,
+          "max_s": 119.155
+        }
+      }
+    },
+    "201->202": {
+      "attempted": 1,
+      "completed": 1,
+      "aborted_link": 0,
+      "eligible": 1,
+      "completion_pct": 100.0,
+      "completed_duration_by_source": {
+        "manager_total_s": {
+          "count": 1,
+          "median_s": 19.786,
+          "min_s": 19.786,
+          "max_s": 19.786
+        }
+      }
+    },
+    "202->102": {
+      "attempted": 1,
+      "completed": 1,
+      "aborted_link": 0,
+      "eligible": 1,
+      "completion_pct": 100.0,
+      "completed_duration_by_source": {
+        "manager_total_s": {
+          "count": 1,
+          "median_s": 132.473,
+          "min_s": 132.473,
+          "max_s": 132.473
+        }
+      }
+    },
+    "102->202": {
+      "attempted": 1,
+      "completed": 1,
+      "aborted_link": 0,
+      "eligible": 1,
+      "completion_pct": 100.0,
+      "completed_duration_by_source": {
+        "manager_total_s": {
+          "count": 1,
+          "median_s": 181.807,
+          "min_s": 181.807,
+          "max_s": 181.807
+        }
+      }
+    },
+    "202->101": {
+      "attempted": 1,
+      "completed": 0,
+      "aborted_link": 0,
+      "eligible": 1,
+      "completion_pct": 0.0,
+      "completed_duration_by_source": {}
+    }
+  },
+  "completed": 5,
+  "aborted_link": 0,
+  "eligible": 6,
+  "completion_pct": 83.33,
+  "stop_reason": "ESP từ chối CLOSE_DOOR: EXPIRED_REQUEST"
+}

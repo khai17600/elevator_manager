@@ -1,0 +1,5 @@
+trial,cycle,start_room,destination_room,start_floor,destination_floor,trip_id,result,elapsed_s,observed_acceptance_s,last_step,reported_floor,amcl_x_m,amcl_y_m,amcl_end_error_m,detail
+1,1,101,201,1,2,0206d19e0bd24bf587fb9c692c2fc548,COMPLETED,109.799,0.298,COMPLETED,2,-0.3258364840161777,-1.3497357749821466,0.1743,
+2,1,201,101,2,1,7c81756242be4988b31e7f6ff40ecdf9,COMPLETED,106.999,0.499,COMPLETED,1,-0.43870703857312304,2.864124846874981,0.1458,
+3,2,101,201,1,2,ba60c933a9ec45f6bcaf3d5ff5a5f4b8,COMPLETED,106.4,0.4,COMPLETED,2,-0.3452952085441298,-1.3541133148224138,0.1585,
+4,2,201,101,2,1,7e127e6d1d64487cbf1b6f817ee9b9fb,MANAGER_FAILED,98.399,0.398,EXITING,1,-3.309418790919735,2.53522839583667,,RPP không hoàn thành quỹ đạo đi ra thang.

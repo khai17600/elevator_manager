@@ -1,0 +1,3 @@
+trial,cycle,start_room,destination_room,start_floor,destination_floor,trip_id,result,elapsed_s,observed_acceptance_s,last_step,reported_floor,amcl_x_m,amcl_y_m,amcl_end_error_m,detail,amcl_start_x_m,amcl_start_y_m,amcl_start_error_m
+1,1,101,102,1,1,58b1bd9839be466c8146074657cac8a5,COMPLETED,29.772,0.272,COMPLETED,1,-0.5692521421043879,-2.1552223379444797,0.1912,,-0.5671116064084583,3.011151462631065,0.0897
+2,1,102,202,1,2,e8f337bdf6d64eb4819ddf4221208713,MANAGER_FAILED,70.498,0.498,EXITING,2,-3.3692391287054684,9.289775746318865,,Không nhận heartbeat ESP trong 10 giây.,-0.5955955676827016,-2.177544576595744,0.2102

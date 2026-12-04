@@ -1,0 +1,2 @@
+trial,cycle,start_room,destination_room,start_floor,destination_floor,trip_id,result,elapsed_s,observed_acceptance_s,last_step,reported_floor,amcl_x_m,amcl_y_m,amcl_end_error_m,detail
+1,1,101,201,1,2,c6841d49d1464711be662a58077fb14e,MANAGER_FAILED,24.699,0.199,ENTERING,1,-3.046992022902587,4.045876706525334,,Không nhận heartbeat ESP trong thời gian cho phép.

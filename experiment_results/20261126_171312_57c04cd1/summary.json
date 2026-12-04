@@ -1,0 +1,23 @@
+{
+  "planned": 10,
+  "attempted": 7,
+  "results": {
+    "COMPLETED": 6,
+    "MANAGER_FAILED": 1
+  },
+  "by_route": {
+    "101->201": {
+      "attempted": 4,
+      "completed": 3
+    },
+    "201->101": {
+      "attempted": 3,
+      "completed": 3
+    }
+  },
+  "completion_pct": 85.71,
+  "mean_success_s": 106.715,
+  "stddev_success_s": 3.567,
+  "max_success_s": 109.999,
+  "stop_reason": "Không nhận heartbeat ESP trong thời gian cho phép."
+}

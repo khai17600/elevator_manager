@@ -1,0 +1,74 @@
+{
+  "planned": 8,
+  "attempted": 8,
+  "results": {
+    "COMPLETED": 8
+  },
+  "by_route": {
+    "101->102": {
+      "attempted": 2,
+      "completed": 2,
+      "aborted_link": 0,
+      "eligible": 2,
+      "completion_pct": 100.0,
+      "completed_duration_by_source": {
+        "manager_total_s": {
+          "count": 2,
+          "median_s": 29.467,
+          "min_s": 28.759,
+          "max_s": 30.175
+        }
+      }
+    },
+    "102->201": {
+      "attempted": 2,
+      "completed": 2,
+      "aborted_link": 0,
+      "eligible": 2,
+      "completion_pct": 100.0,
+      "completed_duration_by_source": {
+        "manager_total_s": {
+          "count": 2,
+          "median_s": 117.238,
+          "min_s": 115.413,
+          "max_s": 119.063
+        }
+      }
+    },
+    "201->202": {
+      "attempted": 2,
+      "completed": 2,
+      "aborted_link": 0,
+      "eligible": 2,
+      "completion_pct": 100.0,
+      "completed_duration_by_source": {
+        "manager_total_s": {
+          "count": 2,
+          "median_s": 19.486,
+          "min_s": 19.083,
+          "max_s": 19.889
+        }
+      }
+    },
+    "202->101": {
+      "attempted": 2,
+      "completed": 2,
+      "aborted_link": 0,
+      "eligible": 2,
+      "completion_pct": 100.0,
+      "completed_duration_by_source": {
+        "manager_total_s": {
+          "count": 2,
+          "median_s": 121.727,
+          "min_s": 120.078,
+          "max_s": 123.377
+        }
+      }
+    }
+  },
+  "completed": 8,
+  "aborted_link": 0,
+  "eligible": 8,
+  "completion_pct": 100.0,
+  "stop_reason": null
+}

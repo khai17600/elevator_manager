@@ -1,0 +1,44 @@
+{
+  "planned": 2,
+  "attempted": 2,
+  "results": {
+    "COMPLETED": 2
+  },
+  "by_route": {
+    "101->201": {
+      "attempted": 1,
+      "completed": 1,
+      "aborted_link": 0,
+      "eligible": 1,
+      "completion_pct": 100.0,
+      "completed_duration_by_source": {
+        "manager_total_s": {
+          "count": 1,
+          "median_s": 108.503,
+          "min_s": 108.503,
+          "max_s": 108.503
+        }
+      }
+    },
+    "201->101": {
+      "attempted": 1,
+      "completed": 1,
+      "aborted_link": 0,
+      "eligible": 1,
+      "completion_pct": 100.0,
+      "completed_duration_by_source": {
+        "manager_total_s": {
+          "count": 1,
+          "median_s": 113.399,
+          "min_s": 113.399,
+          "max_s": 113.399
+        }
+      }
+    }
+  },
+  "completed": 2,
+  "aborted_link": 0,
+  "eligible": 2,
+  "completion_pct": 100.0,
+  "stop_reason": null
+}

@@ -1,0 +1,23 @@
+{
+  "planned": 10,
+  "attempted": 4,
+  "results": {
+    "COMPLETED": 3,
+    "MANAGER_FAILED": 1
+  },
+  "by_route": {
+    "101->201": {
+      "attempted": 2,
+      "completed": 2
+    },
+    "201->101": {
+      "attempted": 2,
+      "completed": 1
+    }
+  },
+  "completion_pct": 75.0,
+  "mean_success_s": 107.733,
+  "stddev_success_s": 1.814,
+  "max_success_s": 109.799,
+  "stop_reason": "RPP không hoàn thành quỹ đạo đi ra thang."
+}
